@@ -7524,3 +7524,46 @@ snapshot_date,origin,destination,city,country,region,departure_date,return_date,
 2027-01-01,PER,SFO,San Francisco,United States,Americas,2027-01-31,2027-02-07,AUD,,,,,,,,,no_data
 2027-01-01,PER,YVR,Vancouver,Canada,Americas,2027-01-31,2027-02-07,AUD,,,,,,,,,no_data
 2027-01-01,PER,YYZ,Toronto,Canada,Americas,2027-01-31,2027-02-07,AUD,,,,,,,,,no_data
+2027-01-02,PER,SYD,Sydney,Australia,Australia & NZ,2027-02-25,2027-03-02,AUD,643.0,JQ,0,0,255,300,1,au,ok_flex
+2027-01-02,PER,MEL,Melbourne,Australia,Australia & NZ,2027-02-07,2027-02-11,AUD,583.0,JQ,0,0,215,260,1,au,ok_flex
+2027-01-02,PER,BNE,Brisbane,Australia,Australia & NZ,2027-02-01,2027-02-04,AUD,496.0,JQ,0,0,275,320,1,au,ok_flex
+2027-01-02,PER,ADL,Adelaide,Australia,Australia & NZ,2027-02-10,2027-02-17,AUD,443.0,JQ,0,0,175,195,1,au,ok_flex
+2027-01-02,PER,AKL,Auckland,New Zealand,Australia & NZ,2027-02-01,2027-02-08,AUD,,,,,,,,,no_data
+2027-01-02,PER,CHC,Christchurch,New Zealand,Australia & NZ,2027-02-01,2027-02-08,AUD,,,,,,,,,no_data
+2027-01-02,PER,SIN,Singapore,Singapore,Southeast Asia,2027-02-16,2027-03-19,AUD,356.0,TR,0,0,315,310,1,au,ok_flex
+2027-01-02,PER,KUL,Kuala Lumpur,Malaysia,Southeast Asia,2027-02-15,2027-02-27,AUD,300.0,AK,0,0,340,345,6,au,ok_flex
+2027-01-02,PER,BKK,Bangkok,Thailand,Southeast Asia,2027-02-01,2027-03-12,AUD,437.0,TR,1,0,470,415,2,au,ok_flex
+2027-01-02,PER,CGK,Jakarta,Indonesia,Southeast Asia,2027-02-01,2027-02-08,AUD,,,,,,,,,no_data
+2027-01-02,PER,DPS,Denpasar,Indonesia,Southeast Asia,2027-02-14,2027-02-18,AUD,260.0,QZ,0,0,220,225,5,au,ok_flex
+2027-01-02,PER,SGN,Ho Chi Minh City,Vietnam,Southeast Asia,2027-02-26,2027-03-22,AUD,451.0,TR,1,1,450,465,1,au,ok_flex
+2027-01-02,PER,HAN,Hanoi,Vietnam,Southeast Asia,2027-02-01,2027-02-08,AUD,,,,,,,,,no_data
+2027-01-02,PER,MNL,Manila,Philippines,Southeast Asia,2027-02-02,2027-02-05,AUD,787.0,TR,1,1,550,575,1,au,ok_flex
+2027-01-02,PER,HKG,Hong Kong,Hong Kong,East Asia,2027-02-01,2027-02-08,AUD,,,,,,,,,no_data
+2027-01-02,PER,TPE,Taipei,Taiwan,East Asia,2027-02-05,2027-02-27,AUD,573.0,TR,1,1,595,590,1,au,ok_flex
+2027-01-02,PER,ICN,Seoul,South Korea,East Asia,2027-02-01,2027-02-08,AUD,,,,,,,,,no_data
+2027-01-02,PER,NRT,Tokyo,Japan,East Asia,2027-02-01,2027-02-07,AUD,1206.0,AK,2,2,850,1005,1,au,ok_flex
+2027-01-02,PER,KIX,Osaka,Japan,East Asia,2027-02-01,2027-02-08,AUD,,,,,,,,,no_data
+2027-01-02,PER,PVG,Shanghai,China,East Asia,2027-02-02,2027-02-11,AUD,921.0,AK,1,2,665,765,11,au,ok_flex
+2027-01-02,PER,PEK,Beijing,China,East Asia,2027-02-01,2027-02-08,AUD,,,,,,,,,no_data
+2027-01-02,PER,CAN,Guangzhou,China,East Asia,2027-02-01,2027-03-14,AUD,733.0,SQ,1,1,565,595,4,au,ok_flex
+2027-01-02,PER,DEL,Delhi,India,South Asia,2027-02-01,2027-02-08,AUD,,,,,,,,,no_data
+2027-01-02,PER,BOM,Mumbai,India,South Asia,2027-02-01,2027-02-08,AUD,,,,,,,,,no_data
+2027-01-02,PER,CMB,Colombo,Sri Lanka,South Asia,2027-02-06,2027-02-14,AUD,877.0,AK,1,1,555,570,2,au,ok_flex
+2027-01-02,PER,DXB,Dubai,United Arab Emirates,Middle East,2027-02-24,2027-03-07,AUD,1355.0,AK,2,2,950,895,1,au,ok_flex
+2027-01-02,PER,DOH,Doha,Qatar,Middle East,2027-02-01,2027-02-08,AUD,,,,,,,,,no_data
+2027-01-02,PER,AUH,Abu Dhabi,United Arab Emirates,Middle East,2027-02-01,2027-02-08,AUD,,,,,,,,,no_data
+2027-01-02,PER,LHR,London,United Kingdom,Europe,2027-02-01,2027-03-13,AUD,1434.0,AK,2,2,1240,1185,5,au,ok_flex
+2027-01-02,PER,CDG,Paris,France,Europe,2027-02-01,2027-02-08,AUD,,,,,,,,,no_data
+2027-01-02,PER,FRA,Frankfurt,Germany,Europe,2027-02-01,2027-02-08,AUD,,,,,,,,,no_data
+2027-01-02,PER,AMS,Amsterdam,Netherlands,Europe,2027-02-01,2027-02-08,AUD,,,,,,,,,no_data
+2027-01-02,PER,FCO,Rome,Italy,Europe,2027-02-01,2027-02-08,AUD,,,,,,,,,no_data
+2027-01-02,PER,MAD,Madrid,Spain,Europe,2027-02-01,2027-02-08,AUD,,,,,,,,,no_data
+2027-01-02,PER,IST,Istanbul,Turkey,Europe,2027-02-01,2027-03-13,AUD,1239.0,QF,1,1,1020,970,1,au,ok_flex
+2027-01-02,PER,ZRH,Zurich,Switzerland,Europe,2027-02-01,2027-02-08,AUD,,,,,,,,,no_data
+2027-01-02,PER,JNB,Johannesburg,South Africa,Africa,2027-02-22,2027-03-03,AUD,1578.0,TR,3,1,1320,1160,1,au,ok_flex
+2027-01-02,PER,CAI,Cairo,Egypt,Africa,2027-02-01,2027-02-08,AUD,,,,,,,,,no_data
+2027-01-02,PER,JFK,New York,United States,Americas,2027-02-01,2027-02-08,AUD,,,,,,,,,no_data
+2027-01-02,PER,LAX,Los Angeles,United States,Americas,2027-02-01,2027-02-08,AUD,,,,,,,,,no_data
+2027-01-02,PER,SFO,San Francisco,United States,Americas,2027-02-01,2027-02-08,AUD,,,,,,,,,no_data
+2027-01-02,PER,YVR,Vancouver,Canada,Americas,2027-02-01,2027-02-08,AUD,,,,,,,,,no_data
+2027-01-02,PER,YYZ,Toronto,Canada,Americas,2027-02-01,2027-02-08,AUD,,,,,,,,,no_data
